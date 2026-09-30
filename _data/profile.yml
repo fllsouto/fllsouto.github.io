@@ -1,0 +1,59 @@
+name: Fellipe Souto
+headline: Senior Software Engineer | AI/ML & Systems Architecture
+links:
+  portfolio: https://fllsouto.github.io
+  github: https://github.com/fllsouto
+  linkedin: https://www.linkedin.com/in/fllsouto
+  email: f.souto@outlook.com
+  company: { name: Binary Forge IT, url: https://github.com/binary-forge-it }
+about: >-
+  Nearly 14 years delivering production software across AI/ML, fintech, logistics, legal technology,
+  SaaS and enterprise data platforms. I combine hands-on Python and Java with agentic AI, RAG and
+  systems architecture, and I have spent years teaching what I build, from Caelum classrooms to
+  university lectures at FIAP.
+currently: >-
+  Currently Senior Software Engineer / ML Engineer at Data Meaning, through my consultancy
+  [Binary Forge IT](https://github.com/binary-forge-it).
+now:
+  - >-
+    Senior Software Engineer / Machine Learning Engineer at **Data Meaning** through Binary Forge IT
+    (since Sep 2024), leading full-stack engineering and systems architecture for a production
+    data-quality platform.
+  - >-
+    Founder of **[Binary Forge IT](https://github.com/binary-forge-it)** (since May 2023), my consulting
+    practice for international clients.
+impact:
+  - title: Data-quality platform for a US Fortune 500 retailer
+    text: >-
+      full-stack lead and architect; thousands of rules scanning millions of records several times
+      daily through Databricks, used by 30+ BI professionals.
+  - title: Route optimisation at Zé Delivery
+    text: >-
+      combinatorial and heuristic order batching on AWS Lambda that grouped 97% of orders, scaling from
+      1 to 82 dark stores as annual orders grew from ~200k to 4M.
+  - title: Agentic RAG MVP
+    text: >-
+      designed and built end to end with React, FastAPI, LangGraph, LangChain, Claude SDK and Azure AI
+      Search, with CI/CD and container-native deployment on AKS.
+services:
+  intro: Through Binary Forge IT I offer
+  short: Training & workshops for teams · private teaching · IT career coaching
+  items:
+    - title: Training & workshops for teams
+      text: Java & Spring, Domain-Driven Design, testing & TDD, Docker & DevOps, and applied AI (RAG and agents).
+    - title: Private teaching
+      text: 1:1 lessons, from programming fundamentals to software architecture.
+    - title: IT career coaching
+      text: For developers planning their next step, from CV and interviews to growing into senior roles.
+education:
+  - BSc in Computer Science, IME – University of São Paulo (2013–2018)
+  - Postgraduate coursework in Software Technology, Escola Politécnica – USP (2021–2022)
+  - Advanced Training in Complex Data Mining, IC – UNICAMP (2021)
+pt_br:
+  headline: Engenheiro de Software Sênior | IA/ML e Arquitetura de Sistemas
+  summary: >-
+    Quase 14 anos entregando software em produção em IA/ML, fintech, logística, legal tech, SaaS e
+    plataformas de dados corporativas. Fundador da Binary Forge IT, por onde atendo clientes
+    internacionais. Fui instrutor técnico na Caelum (100+ alunos), produtor de conteúdo na Alura e
+    professor de DDD com Java na FIAP.
+  services: Ofereço treinamentos e workshops para equipes, aulas particulares e mentoria de carreira em TI

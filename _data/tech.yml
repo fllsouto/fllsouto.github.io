@@ -1,0 +1,59 @@
+# label: simple-icons slug (null = text-only badge). Every label used in _data must be here.
+Python: python
+Java: openjdk
+TypeScript: typescript
+JavaScript: javascript
+SQL: null
+Scala: scala
+Kotlin: kotlin
+Bash: gnubash
+R: r
+LangGraph: langgraph
+LangChain: langchain
+Claude SDK: claude
+OpenAI: null
+Ollama: ollama
+Azure AI Foundry: null
+Azure AI Search: null
+RAG: null
+Chroma: null
+React: react
+Redux: redux
+Angular: angular
+HTML5: html5
+CSS3: css
+Express: express
+Node.js: nodedotjs
+FastAPI: fastapi
+Spring: spring
+Django: django
+Quarkus: quarkus
+Dropwizard: null
+Celery: celery
+Ruby on Rails: rubyonrails
+REST/OpenAPI: openapiinitiative
+OpenAPI: openapiinitiative
+Swagger: swagger
+Scalatra: null
+ScalaTest: null
+Akka: null
+sbt: null
+Azure: null
+AWS: null
+AWS Lambda: null
+Serverless: serverless
+Kubernetes: kubernetes
+Docker: docker
+Helm: helm
+Terraform: terraform
+GitHub Actions: githubactions
+Databricks: databricks
+Snowflake: snowflake
+PostgreSQL: postgresql
+MySQL: mysql
+Grafana: grafana
+Collibra: null
+Alteryx: null
+Honeycomb: null
+Shiny: null
+OWASP: owasp

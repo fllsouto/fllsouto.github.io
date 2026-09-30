@@ -1,0 +1,28 @@
+intro: >-
+  I trained 100+ students as a technical instructor at Caelum (Java, Spring, testing, application
+  security, microservices, DevOps and Docker), produced technical content for Alura, and taught
+  Domain-Driven Design with Java at FIAP. The code I wrote with my classes is open.
+short: Trained 100+ students at Caelum, produced content for Alura and taught DDD with Java at FIAP.
+courses:
+  - course: Domain-Driven Design with Java (2024)
+    school: FIAP
+    tech: [Java]
+    repos:
+      - { name: 2espw-2024-dddjava, licensed: true }
+      - { name: 2espx-2024-dddjava, licensed: true }
+      - { name: check_point_fiap_esp_wx_s2_2024, licensed: true }
+      - { name: global_solution_fiap_esp_wx_s2_2024, licensed: false }
+  - { course: FJ-21, school: Caelum, tech: [Java],
+      repos: [ { name: fj21-tarefas, licensed: false }, { name: fj21-agenda, licensed: false }, { name: fj21-jdbc, licensed: false }, { name: fj21-custom-jd, licensed: false } ] }
+  - { course: "FJ-22: Desenvolvendo na prática com Spring e testes", school: Caelum, tech: [Java, Spring],
+      repos: [ { name: fj22, licensed: false }, { name: fj22-custom-jd, licensed: false } ] }
+  - { course: "FJ-27: Spring Framework", school: Caelum, tech: [Spring],
+      repos: [ { name: fj27, licensed: false }, { name: fj27-custom-jd, licensed: false } ] }
+  - { course: FJ-33 (Spring Cloud Config), school: Caelum, tech: [Spring],
+      repos: [ { name: fj33-config-server-repo, licensed: false } ] }
+  - { course: "DO-26: Infraestrutura ágil com Docker e Docker Swarm", school: Caelum, tech: [Docker],
+      repos: [ { name: do26, licensed: false } ] }
+  - { course: "PY-14: Python e Orientação a Objeto", school: Caelum, tech: [Python],
+      repos: [ { name: py14, licensed: false } ] }
+  - { course: JS-46 (React & Redux), school: Caelum, tech: [React, Redux],
+      repos: [ { name: js46-react-redux, licensed: false } ] }

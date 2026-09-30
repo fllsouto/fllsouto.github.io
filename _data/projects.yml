@@ -1,0 +1,16 @@
+- name: Purple Authorizer
+  repo: binary-forge-it/purple-authorizer
+  year: 2016
+  context: Technical challenge (Nubank)
+  summary: >-
+    Ranks the vertices of a social graph by closeness centrality, serves the ranking through a REST
+    API, and propagates fraud penalties that decay with graph distance.
+  stack: [Scala, Scalatra, ScalaTest, Node.js]
+- name: "Dining Philosophers: Actor Model"
+  repo: fllsouto/dining_philosophers_actor_model
+  year: 2016
+  context: BSc capstone, IME-USP
+  summary: >-
+    A study of concurrency through the Actor Model: Akka actors competing for shared resources in the
+    classic Dining Philosophers problem.
+  stack: [Scala, Akka, sbt]

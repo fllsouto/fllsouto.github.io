@@ -1,0 +1,7 @@
+areas:
+  - { area: Languages, items: [Python, Java, TypeScript, JavaScript, SQL, Scala, Kotlin] }
+  - { area: AI & Retrieval, items: [LangGraph, LangChain, Claude SDK, OpenAI, Ollama, Azure AI Foundry, RAG, Chroma] }
+  - { area: Web & Backend, items: [React, Express, FastAPI, Spring, Django, Quarkus, Celery, REST/OpenAPI] }
+  - { area: Cloud & Platform, items: [Azure, AWS, Kubernetes, Docker, Helm, Terraform, GitHub Actions] }
+  - { area: Data, items: [Databricks, Snowflake, PostgreSQL, MySQL, Grafana] }
+practices: [Agile, DDD, Clean Code & Architecture, TDD/BDD]

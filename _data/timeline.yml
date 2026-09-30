@@ -1,0 +1,18 @@
+- { period: 2024 – now, role: Senior Software Engineer / ML Engineer, company: Data Meaning (via Binary Forge IT), field: Enterprise data quality & AI,
+    stack: [Python, Django, FastAPI, React, TypeScript, LangGraph, LangChain, Claude SDK, Ollama, OpenAI, Chroma, Azure AI Search, Databricks, Snowflake, Collibra, Alteryx, Azure, Kubernetes, Helm, GitHub Actions] }
+- { period: "2023", role: Senior Software Engineering Consultant, company: Campspot, field: SaaS booking platform,
+    stack: [Java, Kotlin, Spring, Quarkus, Dropwizard, Python, JavaScript, TypeScript, Angular, MySQL, PostgreSQL, AWS, Honeycomb] }
+- { period: 2022 – 2023, role: Staff Software Engineer (Squad Lead), company: Zup Innovation, field: Banking-as-a-Service,
+    stack: [Java, Kotlin, Python, JavaScript, TypeScript, Bash, HTML5, CSS3, OpenAPI, Swagger, Terraform, Kubernetes, GitHub Actions] }
+- { period: "2022", role: "Senior Software Developer, Platform Engineer", company: Vinta Software, field: Legal tech,
+    stack: [Python, Django, Celery, MySQL, Azure] }
+- { period: 2020 – 2022, role: Software Engineer, company: Zé Delivery, field: Logistics & route optimisation,
+    stack: [Python, AWS Lambda, Serverless, R, Shiny] }
+- { period: 2019 – 2020, role: Technical Instructor, company: Caelum, field: Technical education,
+    stack: [Java, Spring, Docker, OWASP] }
+- { period: 2017 – 2019, role: Full-Stack Software Engineer, company: Alura, field: Online learning,
+    stack: [Java, Spring, Ruby on Rails, AWS] }
+- { period: 2016 – 2017, role: Software Engineer, company: Avenue Code, field: Quality engineering & web,
+    stack: [Java, Ruby on Rails, JavaScript] }
+- { period: 2013 – 2016, role: Software Engineering Intern, company: Medicinia · Nextar · FLOSS Competence Center (USP), field: Web & open source,
+    stack: [Ruby on Rails, Java, JavaScript, MySQL] }

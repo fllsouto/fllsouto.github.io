@@ -1,0 +1,19 @@
+title: Fellipe Souto
+description: >-
+  Career, projects, free teaching material and services of Fellipe Souto, Senior Software
+  Engineer focused on AI/ML and systems architecture.
+url: https://fllsouto.github.io
+baseurl: ""
+lang: en
+
+sass:
+  style: compressed
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - package.json
+  - test/
+  - vendor/
+  - node_modules/
