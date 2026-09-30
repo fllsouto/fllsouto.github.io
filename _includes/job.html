@@ -1,0 +1,11 @@
+{%- assign job = include.job -%}
+<li>
+  <article class="job">
+    <p class="period">{{ job.period | escape }}</p>
+    <div>
+      <h3>{{ job.role | escape }} <span class="company">· {{ job.company | escape }}</span></h3>
+      <p class="field">{{ job.field | escape }}</p>
+      <ul class="badges" aria-label="Stack">{% for label in job.stack %}{% include badge.html label=label %}{% endfor %}</ul>
+    </div>
+  </article>
+</li>

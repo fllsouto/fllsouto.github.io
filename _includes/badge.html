@@ -1,0 +1,2 @@
+{%- assign slug = site.data.tech[include.label] -%}
+<li class="tech">{% if slug %}{% include icons/{{ slug }}.svg %}{% endif %}<span>{{ include.label | escape }}</span></li>

@@ -1,3 +1,25 @@
 <!doctype html>
-<html lang="{{ site.lang }}"><head><meta charset="utf-8"><title>{{ site.title }}</title></head>
-<body>{{ content }}</body></html>
+{%- assign profile = site.data.profile %}
+<html lang="{{ site.lang }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ profile.name | escape }} · {{ profile.headline | escape }}</title>
+  <meta name="description" content="{{ site.description | strip | escape }}">
+  <link rel="canonical" href="{{ page.url | absolute_url }}">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="{{ profile.name | escape }} · {{ profile.headline | escape }}">
+  <meta property="og:description" content="{{ site.description | strip | escape }}">
+  <meta property="og:url" content="{{ page.url | absolute_url }}">
+  <link rel="preload" href="{{ '/assets/fonts/public-sans.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="{{ '/assets/fonts/press-start-2p.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}">
+</head>
+<body>
+  {{ content }}
+  <footer class="page site-footer">
+    <a href="{{ profile.links.github }}">More on GitHub <span aria-hidden="true">→</span></a>
+    <p>Banner inspired by <a href="https://github.com/filipedeschamps/doom-fire-algorithm">Filipe Deschamps's Doom fire algorithm playground</a>.</p>
+  </footer>
+</body>
+</html>
