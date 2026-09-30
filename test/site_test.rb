@@ -75,3 +75,12 @@ class EscapingTest < Minitest::Test
     refute_includes html, "<script>alert(1)"
   end
 end
+
+class BannerMarkupTest < Minitest::Test
+  def test_hero_loads_the_banner_module
+    html = File.read(File.join(SiteBuild.default, "index.html"))
+    assert_includes html, '<canvas id="banner" class="banner" aria-hidden="true"></canvas>'
+    assert_includes html, '<script type="module" src="/assets/js/banner.js"></script>'
+    assert File.exist?(File.join(SiteBuild.default, "assets/js/wind-field.js"))
+  end
+end
