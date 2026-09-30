@@ -58,6 +58,14 @@ class SiteTest < Minitest::Test
     refute_match(/\{\{|\{%/, html)
   end
 
+  def test_hero_headline_stays_legible_on_phones
+    css = File.read(File.join(SiteBuild.default, "assets/css/main.css"))
+    block = css.scan(/\.hero \.headline\{([^}]*)\}/).flatten.find { |b| b.include?("font-size") }
+    refute_nil block, "missing a .hero .headline font-size rule"
+    floor = block[/font-size:\s*clamp\(\s*([\d.]+)rem/, 1]
+    assert floor && floor.to_f >= 0.6, "headline font-size floor is #{floor.inspect}rem; phones need at least 0.6rem"
+  end
+
   def test_repo_tooling_is_not_published
     %w[Gemfile Gemfile.lock README.md package.json test].each do |path|
       refute File.exist?(File.join(SiteBuild.default, path)), "#{path} should not be published"
@@ -72,6 +80,17 @@ class EscapingTest < Minitest::Test
     end
     html = File.read(File.join(destination, "index.html"))
     assert_includes html, "Tom &amp; Jerry &lt;script&gt;alert(1)&lt;/script&gt;"
+    refute_includes html, "<script>alert(1)"
+  end
+
+  def test_prose_fields_escape_html_but_render_inline_markdown
+    destination = SiteBuild.build_with_data do |data|
+      data["profile"]["now"][0] = "Tom & Jerry <script>alert(1)</script> **bold**"
+      data["profile"]["impact"][0]["text"] = "scanning via **Databricks** and [docs](https://example.com)"
+    end
+    html = File.read(File.join(destination, "index.html"))
+    assert_includes html, "Tom &amp; Jerry &lt;script&gt;alert(1)&lt;/script&gt; <strong>bold</strong>"
+    assert_includes html, 'scanning via <strong>Databricks</strong> and <a href="https://example.com">docs</a>'
     refute_includes html, "<script>alert(1)"
   end
 end

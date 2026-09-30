@@ -24,10 +24,10 @@ layout: default
 
   <section id="about">
     <h2>About</h2>
-    <p class="prose">{{ profile.about | escape }}</p>
+    <p class="prose">{{ profile.about | escape | markdownify | remove: '<p>' | remove: '</p>' | strip }}</p>
     <ul class="prose">
       {%- for item in profile.now %}
-      <li>{{ item | markdownify | remove: '<p>' | remove: '</p>' | strip }}</li>
+      <li>{{ item | escape | markdownify | remove: '<p>' | remove: '</p>' | strip }}</li>
       {%- endfor %}
     </ul>
   </section>
@@ -38,7 +38,7 @@ layout: default
       {%- for item in profile.impact %}
       <article class="card impact">
         <h3>{{ item.title | escape }}</h3>
-        <p>{{ item.text | escape }}</p>
+        <p>{{ item.text | escape | markdownify | remove: '<p>' | remove: '</p>' | strip }}</p>
       </article>
       {%- endfor %}
     </div>
@@ -80,7 +80,7 @@ layout: default
 
   <section id="teaching">
     <h2>Teaching &amp; free material</h2>
-    <p class="prose">{{ site.data.teaching.intro | escape }}</p>
+    <p class="prose">{{ site.data.teaching.intro | escape | markdownify | remove: '<p>' | remove: '</p>' | strip }}</p>
     <div class="table-scroll">
       <table class="courses">
         <thead><tr><th>Course</th><th>School</th><th>Tech</th><th>Repositories</th></tr></thead>
@@ -113,7 +113,7 @@ layout: default
     <h2>Education</h2>
     <ul class="prose">
       {%- for item in profile.education %}
-      <li>{{ item | escape }}</li>
+      <li>{{ item | escape | markdownify | remove: '<p>' | remove: '</p>' | strip }}</li>
       {%- endfor %}
     </ul>
   </section>

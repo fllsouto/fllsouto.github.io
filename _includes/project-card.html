@@ -3,7 +3,7 @@
 <article class="card project-card">
   <h3><a href="{{ repo_url }}">{{ p.name | escape }}</a></h3>
   <p class="meta">{{ p.year }} · {{ p.context | escape }}</p>
-  <p>{{ p.summary | escape }}</p>
+  <p>{{ p.summary | escape | markdownify | remove: '<p>' | remove: '</p>' | strip }}</p>
   <ul class="badges" aria-label="Stack">{% for label in p.stack %}{% include badge.html label=label %}{% endfor %}</ul>
   <a class="repo" href="{{ repo_url }}">{{ p.repo | escape }} <span aria-hidden="true">→</span></a>
 </article>

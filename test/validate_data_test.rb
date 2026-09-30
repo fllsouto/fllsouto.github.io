@@ -66,6 +66,23 @@ class ValidateDataTest < Minitest::Test
   def test_rejects_empty_practices
     assert_invalid("stack.yml: practices must be a non-empty list") { |d| d["stack"]["practices"] = [] }
   end
+
+  def icons_dir
+    File.join(SiteBuild::ROOT, "_includes", "icons")
+  end
+
+  def test_accepts_the_real_data_with_the_icon_check
+    assert_same data, DataValidator.validate!(data, icons_dir: icons_dir)
+  end
+
+  def test_rejects_a_logo_slug_without_a_local_icon
+    broken = Marshal.load(Marshal.dump(data))
+    broken["tech"]["Vue"] = "vuedotjs"
+    broken["teaching"]["courses"][7]["tech"] << "Vue"
+    error = assert_raises(DataValidator::Error) { DataValidator.validate!(broken, icons_dir: icons_dir) }
+    assert_includes error.message, "tech.yml Vue: no icon _includes/icons/vuedotjs.svg"
+    assert_includes error.message, "simple-icons 16.33.0"
+  end
 end
 
 class DataValidationBuildTest < Minitest::Test
@@ -75,5 +92,14 @@ class DataValidationBuildTest < Minitest::Test
     end
     assert_includes error.message, "timeline.yml entry #2 (Campspot)"
     assert_includes error.message, "add it to _data/tech.yml"
+  end
+  def test_build_explains_a_missing_icon_instead_of_a_liquid_error
+    error = assert_raises(DataValidator::Error) do
+      SiteBuild.build_with_data do |data|
+        data["tech"]["Vue"] = "vuedotjs"
+        data["stack"]["areas"][2]["items"] << "Vue"
+      end
+    end
+    assert_includes error.message, "no icon _includes/icons/vuedotjs.svg"
   end
 end

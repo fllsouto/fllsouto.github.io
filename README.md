@@ -17,7 +17,17 @@ All content lives in `_data/`. The profile README at
 | `tech.yml` | every technology label → simple-icons slug (`null` = text-only badge) |
 | `stack.yml` · `timeline.yml` · `projects.yml` · `teaching.yml` | the page sections |
 
-Every technology label used anywhere must exist in `tech.yml`. The build fails with a message naming
+Every technology label used anywhere must exist in `tech.yml`. To add one with a logo, map it to its
+simple-icons slug and add the icon (same version and treatment as the others):
+
+```bash
+slug=vuedotjs
+curl -sf "https://cdn.jsdelivr.net/npm/simple-icons@16.33.0/icons/${slug}.svg" \
+  | sed -E 's#<svg role="img" #<svg class="icon" aria-hidden="true" focusable="false" fill="currentColor" #; s#<title>[^<]*</title>##' \
+  > "_includes/icons/${slug}.svg"
+```
+
+Map it to `null` instead for a text-only badge. The build fails with a message naming
 the file, entry and field when data is malformed, and the live page is left unchanged.
 
 ## Run locally

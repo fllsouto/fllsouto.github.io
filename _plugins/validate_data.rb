@@ -8,21 +8,32 @@ module DataValidator
 
   REPO_FORMAT = %r{\A[\w.-]+/[\w.-]+\z}
   REPO_NAME = /\A[\w.-]+\z/
+  ICON_SOURCE = "simple-icons 16.33.0 (see _includes/icons/SOURCE.txt)"
 
   module_function
 
-  def validate!(data)
+  # icons_dir: when given, every logo slug in tech.yml must have <icons_dir>/<slug>.svg.
+  def validate!(data, icons_dir: nil)
     tech = data["tech"]
     unless tech.is_a?(Hash) && !tech.empty?
       raise Error, "tech.yml must map technology labels to a simple-icons slug or null"
     end
 
+    validate_icons(tech, icons_dir) if icons_dir
     validate_profile(data["profile"])
     validate_stack(data["stack"], tech)
     validate_timeline(data["timeline"], tech)
     validate_projects(data["projects"], tech)
     validate_teaching(data["teaching"], tech)
     data
+  end
+
+  def validate_icons(tech, icons_dir)
+    tech.each do |label, slug|
+      next if slug.nil? || File.exist?(File.join(icons_dir, "#{slug}.svg"))
+
+      raise Error, "tech.yml #{label}: no icon _includes/icons/#{slug}.svg; fetch it from #{ICON_SOURCE} or set it to null"
+    end
   end
 
   def validate_profile(profile)
@@ -126,6 +137,6 @@ end
 
 if defined?(Jekyll::Hooks)
   Jekyll::Hooks.register :site, :post_read do |site|
-    DataValidator.validate!(site.data)
+    DataValidator.validate!(site.data, icons_dir: site.in_source_dir("_includes", "icons"))
   end
 end
