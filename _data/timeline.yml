@@ -1,7 +1,7 @@
 - { period: 2024 – now, role: Senior Software Engineer / ML Engineer, company: Data Meaning (via Binary Forge IT), field: Enterprise data quality & AI,
     stack: [Python, Django, FastAPI, React, TypeScript, LangGraph, LangChain, Claude SDK, Ollama, OpenAI, Chroma, Azure AI Search, Databricks, Snowflake, Collibra, Alteryx, Azure, Kubernetes, Helm, GitHub Actions] }
 - { period: "2023", role: Senior Software Engineering Consultant, company: Campspot, field: SaaS booking platform,
-    stack: [Java, Kotlin, Spring, Quarkus, Dropwizard, Python, JavaScript, TypeScript, Angular, MySQL, PostgreSQL, AWS, Honeycomb] }
+    stack: [Java, Spring, Quarkus, Dropwizard, Python, JavaScript, TypeScript, Angular, MySQL, PostgreSQL, AWS, Honeycomb] }
 - { period: 2022 – 2023, role: Staff Software Engineer (Squad Lead), company: Zup Innovation, field: Banking-as-a-Service,
     stack: [Java, Kotlin, Python, JavaScript, TypeScript, Bash, HTML5, CSS3, OpenAPI, Swagger, Terraform, Kubernetes, GitHub Actions] }
 - { period: "2022", role: "Senior Software Developer, Platform Engineer", company: Vinta Software, field: Legal tech,
